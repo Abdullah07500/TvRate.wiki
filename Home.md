@@ -151,7 +151,7 @@ Movie images are not stored in MongoDB. The app stores poster paths and loads im
 ## Team Members
 
 | Name | Student ID |
-|---|---|---|
+|---|---|
 | Abdullah Alhagbani | 443018344 |
 | Abdullah Alwehaibi | 442015909 |
 | Member 3 Name | Student ID |
