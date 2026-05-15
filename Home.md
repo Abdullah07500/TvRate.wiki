@@ -153,7 +153,7 @@ Movie images are not stored in MongoDB. The app stores poster paths and loads im
 | Name | Student ID | Contribution |
 |---|---|---|
 | Abdullah Alhagbani | 443018344 |
-| Abdullah Alwehaibi | Student ID |
+| Abdullah Alwehaibi | 442015909 |
 | Member 3 Name | Student ID |
 
 > Web Application Development course
