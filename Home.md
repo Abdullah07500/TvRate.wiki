@@ -39,7 +39,7 @@ TvRate allows users to search for movies and TV shows, write reviews, save items
 
 ## Flow Chart
 
-![App Navigation Flow Chart](screenshots/flowchart.png) 
+![Top Movies](https://raw.githubusercontent.com/Abdullah07500/TvRate/main/screenshots/flowchart.png) 
 
 ---
 
