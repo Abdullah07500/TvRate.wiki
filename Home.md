@@ -39,37 +39,7 @@ TvRate allows users to search for movies and TV shows, write reviews, save items
 
 ## Flow Chart
 
-User  
-|  
-|-- Register / Login  
-|  
-|-- Browse  
-|     |-- Search Movies & TV Shows  
-|     |-- Search People by username  
-|     |-- Open Review Modal  
-|     |-- Add to Watchlist  
-|     |-- Follow / Unfollow user  
-|  
-|-- Review Space  
-|     |-- Everyone tab  
-|     |-- Following tab  
-|  
-|-- Top Movies  
-|     |-- Top 10  
-|     |-- Top 100  
-|     |-- Popular  
-|  
-|-- Coming Soon  
-|     |-- Upcoming releases  
-|  
-|-- Profile Page  
-|     |-- Reviews tab  
-|     |-- Watchlist tab  
-|     |-- Followers / Following  
-|     |-- Edit bio  
-|  
-|-- My List  
-      |-- Personal watchlist  
+![App Navigation Flow Chart](screenshots/flowchart.png) 
 
 ---
 
